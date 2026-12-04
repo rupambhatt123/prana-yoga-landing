@@ -1,0 +1,373 @@
+{
+  "common": {
+    "siteName": "PranaYoga",
+    "phone": "+1 000 000 000",
+    "email": "info@xyz.com",
+    "address": "Madison Avenue 21c, New York, NY 10010",
+    "socialLinks": {
+      "instagram": "https://instagram.com",
+      "facebook": "https://facebook.com",
+      "youtube": "https://youtube.com"
+    }
+  },
+  "categories": {
+    "Yoga": {
+      "templateComponents": {
+        "template-1": {
+          "shared": {
+            "Header": "YogaHeader1",
+            "Footer": "YogaFooter1"
+          },
+          "pages": {
+            "home": {
+              "components": [
+                { "key": "Hero", "component": "YogaHero1" },
+                { "key": "About", "component": "YogaAbout1" },
+                { "key": "Classes", "component": "YogaClasses1" },
+                { "key": "Trainers", "component": "YogaTrainers1" },
+                { "key": "Packages", "component": "YogaPackages1" },
+                { "key": "Gallery", "component": "YogaGallery1" },
+                { "key": "Testimonials", "component": "YogaTestimonials1" },
+                { "key": "Contact", "component": "YogaContact1" }
+              ]
+            }
+          }
+        }
+      },
+      "sections": {
+        "Header": {
+          "variants": {
+            "YogaHeader1": {
+              "logo": "/logo.png",
+              "navLinks": [
+                { "title": "Home", "path": "#home" },
+                { "title": "About Us", "path": "#about" },
+                { "title": "Services", "path": "#classes" },
+                { "title": "Team", "path": "#trainers" },
+                { "title": "Packages", "path": "#packages" },
+                { "title": "Gallery", "path": "#gallery" },
+                { "title": "Testimonials", "path": "#testimonials" }
+              ],
+              "ctaButton": {
+                "text": "Contact Us",
+                "path": "#contact"
+              }
+            }
+          }
+        },
+        "Hero": {
+          "variants": {
+            "YogaHero1": {
+              "badge": "Breathe • Move • Heal • Belong",
+              "titleLine1": "Find Your",
+              "titleLine2": "Inner Balance",
+              "description": "Experience the power of yoga to calm your mind, strengthen your body and create a healthier, happier you.",
+              "backgroundImage": "/hero.webp"
+            }
+          }
+        },
+        "About": {
+          "variants": {
+            "YogaAbout1": {
+              "badge": "Our Story",
+              "description": "Mariah is a Yoga Instructor from New Hampshire. She attended Ithaca College, where she earned a degree in clinical exercise science. Her specialties are Ashtanga yoga, Hatha yoga, and Kundalini yoga.",
+              "image": "/m1.webp",
+              "motifImage": "/m2.png",
+              "ctaLink": "#classes",
+              "ctaText": "Explore Classes"
+            }
+          }
+        },
+        "Classes": {
+          "variants": {
+            "YogaClasses1": {
+              "badge": "Our Services",
+              "titleLine1": "Yoga Services for",
+              "titleLine2": "a Healthier, Happier You",
+              "description": "At PranaYoga, we offer a wide range of yoga services designed to support your physical, mental and emotional well-being. Whether you are a beginner or an experienced practitioner, our offerings help you build strength, flexibility and inner peace in a supportive environment.",
+              "heroImage": "/m3.webp",
+              "motifImage": "/m4.png",
+              "items": [
+                {
+                  "id": 1,
+                  "title": "Group Yoga Classes",
+                  "description": "Energizing classes for all levels in a friendly and supportive space.",
+                  "image": "/z1.webp",
+                  "ctaText": "Book Now",
+                  "ctaLink": "#contact"
+                },
+                {
+                  "id": 2,
+                  "title": "Personalized Sessions",
+                  "description": "One-to-one yoga sessions tailored to your goals and needs.",
+                  "image": "/g8.webp",
+                  "ctaText": "Book Now",
+                  "ctaLink": "#contact"
+                },
+                {
+                  "id": 3,
+                  "title": "Corporate Yoga",
+                  "description": "Wellness programs to improve focus, reduce stress and boost productivity.",
+                  "image": "/g9.webp",
+                  "ctaText": "Book Now",
+                  "ctaLink": "#contact"
+                },
+                {
+                  "id": 4,
+                  "title": "Yoga Retreats",
+                  "description": "Rejuvenating retreats to help you disconnect, relax and rediscover yourself.",
+                  "image": "/g10.webp",
+                  "ctaText": "Book Now",
+                  "ctaLink": "#contact"
+                }
+              ]
+            }
+          }
+        },
+        "Trainers": {
+          "variants": {
+            "YogaTrainers1": {
+              "badge": "Our Team",
+              "title": "Yoga Trainers",
+              "description": "Meet our experienced and certified yoga trainers who are passionate about guiding you towards a healthier, happier and more balanced life.",
+              "trainers": [
+                {
+                  "id": 1,
+                  "name": "Aaradhya Sharma",
+                  "role": "Hatha Yoga Trainer",
+                  "desc": "Aaradhya specializes in Hatha Yoga and helps students build strength, flexibility and inner peace.",
+                  "image": "/t2.webp",
+                  "tags": ["Hatha Yoga", "Breathing", "Meditation"]
+                },
+                {
+                  "id": 2,
+                  "name": "Rohan Mehta",
+                  "role": "Vinyasa Yoga Trainer",
+                  "desc": "Rohan guides dynamic Vinyasa classes that improve stamina, focus and overall well-being.",
+                  "image": "/t1.webp",
+                  "tags": ["Vinyasa Yoga", "Strength", "Mindfulness"]
+                },
+                {
+                  "id": 3,
+                  "name": "Priya Desai",
+                  "role": "Ashtanga Yoga Trainer",
+                  "desc": "Priya specializes in Ashtanga Yoga and helps students develop discipline, strength and mental clarity.",
+                  "image": "/t3.webp",
+                  "tags": ["Ashtanga Yoga", "Flexibility", "Detox"]
+                },
+                {
+                  "id": 4,
+                  "name": "Neha Kapoor",
+                  "role": "Yin Yoga Trainer",
+                  "desc": "Neha's Yin Yoga classes focus on deep relaxation, stress relief and emotional balance.",
+                  "image": "/t1.webp",
+                  "tags": ["Yin Yoga", "Relaxation", "Stress Relief"]
+                },
+                {
+                  "id": 5,
+                  "name": "Karan Sinha",
+                  "role": "Meditation Trainer",
+                  "desc": "Karan helps students develop mindfulness through guided meditation and breathing practices.",
+                  "image": "/t3.webp",
+                  "tags": ["Meditation", "Pranayama", "Mindfulness"]
+                },
+                {
+                  "id": 6,
+                  "name": "Ananya Rao",
+                  "role": "Power Yoga Trainer",
+                  "desc": "Ananya's Power Yoga sessions focus on building strength, stamina and confidence.",
+                  "image": "/t2.webp",
+                  "tags": ["Power Yoga", "Weight Loss", "Endurance"]
+                }
+              ]
+            }
+          }
+        },
+        "Packages": {
+          "variants": {
+            "YogaPackages1": {
+              "badge": "Our Packages",
+              "title": "Choose Your Yoga Journey",
+              "description": "Flexible and affordable yoga packages designed to fit your goals, lifestyle and experience level. Start your journey towards a healthier, happier and more balanced life.",
+              "heroImage": "/yd1.webp",
+              "featurePills": [
+                { "label": "Certified\nTrainers", "icon": "lotus" },
+                { "label": "All Levels\nWelcome", "icon": "users" },
+                { "label": "Holistic\nWellness", "icon": "heart" },
+                { "label": "Flexible\nSchedules", "icon": "calendar" }
+              ],
+              "plans": [
+                {
+                  "id": 1,
+                  "title": "Basic Package",
+                  "subtitle": "Perfect for beginners who want to start their yoga journey.",
+                  "price": "1,999",
+                  "period": "Month",
+                  "image": "/z1.webp",
+                  "features": [
+                    "8 Group Yoga Classes per Month",
+                    "Basic Yoga & Breathing Techniques",
+                    "Guided by Certified Trainers",
+                    "Access to Online Resources",
+                    "Flexible Class Timings"
+                  ]
+                },
+                {
+                  "id": 2,
+                  "title": "Standard Package",
+                  "subtitle": "Best for regular practitioners looking for complete wellness.",
+                  "price": "3,499",
+                  "period": "Month",
+                  "image": "/g1.webp",
+                  "features": [
+                    "12 Group Yoga Classes per Month",
+                    "All Yoga Styles (Hatha, Vinyasa, Yin)",
+                    "Meditation & Pranayama Sessions",
+                    "Personalized Guidance",
+                    "Access to Wellness Workshops",
+                    "Flexible Class Timings"
+                  ]
+                },
+                {
+                  "id": 3,
+                  "title": "Premium Package",
+                  "subtitle": "A complete package for a transformative yoga experience.",
+                  "price": "5,999",
+                  "period": "Month",
+                  "image": "/g2.webp",
+                  "features": [
+                    "Unlimited Group Yoga Classes",
+                    "Personalized Yoga Sessions (2 per Month)",
+                    "Meditation & Mindfulness Training",
+                    "Customized Wellness Plan",
+                    "Access to All Workshops & Events",
+                    "Priority Booking",
+                    "Flexible Class Timings"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "Gallery": {
+          "variants": {
+            "YogaGallery1": {
+              "badge": "Our Gallery",
+              "titleLine1": "Moments of Wellness",
+              "titleLine2": "Through Our Lens",
+              "categories": [
+                "All",
+                "Yoga Classes",
+                "Workshops",
+                "Events",
+                "Outdoor Sessions"
+              ],
+              "items": [
+                {
+                  "id": 1,
+                  "category": "Yoga Classes",
+                  "title": "Cobra Pose Practice",
+                  "image": "/g1.webp"
+                },
+                {
+                  "id": 2,
+                  "category": "Workshops",
+                  "title": "Meditation Mudra Close-Up",
+                  "image": "/g2.webp"
+                },
+                {
+                  "id": 3,
+                  "category": "Yoga Classes",
+                  "title": "Studio Group Namaste",
+                  "image": "/yd1.webp"
+                },
+                {
+                  "id": 4,
+                  "category": "Outdoor Sessions",
+                  "title": "Standing Bow Pose",
+                  "image": "/g8.webp"
+                },
+                {
+                  "id": 5,
+                  "category": "Yoga Classes",
+                  "title": "Seated Lotus Meditation",
+                  "image": "/g10.webp"
+                },
+                {
+                  "id": 6,
+                  "category": "Outdoor Sessions",
+                  "title": "Lake Mountain Warrior Pose",
+                  "image": "/g9.webp"
+                }
+              ]
+            }
+          }
+        },
+        "Testimonials": {
+          "variants": {
+            "YogaTestimonials1": {
+              "badge": "Testimonials",
+              "titleLine1": "Client ",
+              "titleLine2": "Experiences",
+              "description": "Discover how our clients have benefited from our personalized care and support.",
+              "items": [
+                {
+                  "id": 1,
+                  "author": "Linda Johnson",
+                  "text": "PranaYoga has truly transformed my life. The instructors are highly knowledgeable, and the classes are peaceful and well-structured. I feel more energetic, focused and balanced both physically and mentally."
+                },
+                {
+                  "id": 2,
+                  "author": "Robert Smith",
+                  "text": "The yoga classes at PranaYoga have helped me reduce stress and improve my overall well-being. The environment is calm, supportive and welcoming. Each session leaves me feeling refreshed and more positive."
+                },
+                {
+                  "id": 3,
+                  "author": "Emily Davis",
+                  "text": "I love the personalized approach and attention to detail. The trainers are professional and truly care about your progress. PranaYoga has given me better flexibility, improved focus and a more positive outlook on life."
+                }
+              ]
+            }
+          }
+        },
+        "Contact": {
+          "variants": {
+            "YogaContact1": {
+              "badge": "Contact Us",
+              "title": "CONTACT US OR VISIT",
+              "description": "We would love to hear from you. Get in touch for class details, schedule, or any queries. You can also visit our studio at the location below.",
+              "studio": {
+                "title": "OUR STUDIO",
+                "image": "/g8.webp",
+                "location": "New York, NY 10010",
+                "phone": "+1 000 000 000",
+                "address": "Madison Avenue 21c, New York, NY 10010"
+              }
+            }
+          }
+        },
+"Footer": {
+          "variants": {
+            "YogaFooter1": {
+              "logo": "/white-logo.png",
+              "navLinks": [
+                { "name": "About Us", "href": "#about" },
+                { "name": "Yoga Classes", "href": "#classes" },
+                { "name": "Gallery", "href": "#gallery" },
+                { "name": "Packages", "href": "#packages" },
+                { "name": "Yoga Trainer", "href": "#trainers" },
+                { "name": "Testimonials", "href": "#testimonials" },
+                { "name": "Contact Us", "href": "#contact" }
+              ],
+              "phone": "+1 000 000 000",
+              "email": "info@xyz.com",
+              "location": "Madison Avenue 21c, New York, NY 10010",
+              "copyright": "© 2026 PranaYoga. All rights reserved. Powered by Lestow.",
+              "poweredByUrl": "https://lestow.com"
+            }
+          }
+        }
+      }
+    }
+  }
+}
