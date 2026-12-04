@@ -20,6 +20,17 @@ export default function ClassesSection() {
     setActiveIndex((prev) => (prev === items.length - 1 ? 0 : prev + 1));
   };
 
+  const handleBookClick = (e: React.MouseEvent<HTMLAnchorElement>, href?: string) => {
+    const targetHref = href || '#contact';
+    if (targetHref.startsWith('#')) {
+      const targetEl = document.getElementById(targetHref.slice(1));
+      if (targetEl) {
+        e.preventDefault();
+        targetEl.scrollIntoView({ behavior: 'smooth' });
+      }
+    }
+  };
+
   return (
     <section className="relative bg-[#F3EFE8] py-10 sm:py-14 lg:py-16 overflow-hidden">
       <div className="max-w-[1360px] mx-auto px-4 sm:px-8 lg:px-12 relative z-10">
@@ -79,7 +90,8 @@ export default function ClassesSection() {
                   {items[activeIndex]?.description}
                 </p>
                 <Link
-                  href={items[activeIndex]?.ctaLink}
+                  href={items[activeIndex]?.ctaLink || '#contact'}
+                  onClick={(e) => handleBookClick(e, items[activeIndex]?.ctaLink)}
                   className="inline-flex items-center gap-2 bg-[#2A4432] text-white px-5 py-2 rounded-full text-xs font-medium"
                 >
                   <span>{items[activeIndex]?.ctaText}</span>
@@ -147,7 +159,8 @@ export default function ClassesSection() {
 
               <div className="px-4 sm:px-5 pb-4 pt-1">
                 <Link
-                  href={item.ctaLink}
+                  href={item.ctaLink || '#contact'}
+                  onClick={(e) => handleBookClick(e, item.ctaLink)}
                   className="inline-flex items-center gap-1.5 text-[13px] font-semibold text-[#B58542] hover:text-[#143928] transition-colors"
                 >
                   <span>{item.ctaText}</span>
